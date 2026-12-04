@@ -1,0 +1,8 @@
+{
+  "name": "Micten – Technical Service Marketplace",
+  "description": "Micten connects customers in Nepal with skilled technicians for electrical, plumbing, appliance and AC repair.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
